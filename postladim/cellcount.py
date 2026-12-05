@@ -8,7 +8,6 @@ Presently by counting (possibly weighted) particles in grid cells
 # Institute of Marine Research
 # ------------------------------
 
-
 import numpy as np
 import xarray as xr
 

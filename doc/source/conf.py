@@ -26,7 +26,7 @@ copyright = "2022, Institute of Marine Research"  # noqa: A001
 version = "2.0"
 # The full version, including alpha/beta/rc tags
 release = "2.0.0"
-today_fmt = "%Y-%m-%d
+today_fmt = "%Y-%m-%d"
 
 # -- General configuration ---------------------------------------------------
 

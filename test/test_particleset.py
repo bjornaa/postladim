@@ -1,6 +1,6 @@
 """Check the ParticleSet class"""
 
-import os
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -258,5 +258,5 @@ def test_particlefile(particle_set):
     ps = particle_set
     ps.to_netcdf("test.nc")
     # pf = ParticleFile("test.nc")
-    os.unlink("test.nc")
+    Path("test.nc").unlink()  # Clean up
     # assert pf == ps
